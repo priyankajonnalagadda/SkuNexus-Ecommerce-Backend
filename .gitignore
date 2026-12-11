@@ -1,6 +1,8 @@
+@"
 node_modules/
 dist/
 .env
 .env.*
 !.env.example
 coverage/
+"@ | Out-File -Encoding utf8 .gitignore
